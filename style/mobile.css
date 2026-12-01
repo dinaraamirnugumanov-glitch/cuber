@@ -1,5 +1,5 @@
 @media (max-Width: 600px){
-    .block2, .block3, .block4, .block5, .block6, .block7{
+    .block3, .block4, .block5, .block6, .block7{
         display: none;
     }
     .main_block .container{
@@ -69,5 +69,35 @@
     .main_block .container .content .img3{
         width: 300px;
         border-radius: 30px;
+    }
+    .block2{
+        width: 95%;
+        margin: 0 auto;
+        padding-top: 30px;
+    }
+    .block2 .dirch{
+        width: 100%;
+        flex-direction: column;
+    }
+    .block2 .dirch img{
+        width: 39%;
+        margin-bottom: 40px;
+    }
+    .block2 .dirch .article{
+        width: 100%;
+    }
+    .block2 .dirch .article p{
+        font-size: 13px;
+        text-align: center;
+        color: rgb(129, 105, 97);
+        margin-bottom: 30px;
+    }
+    .block2 .dirch .article h1{
+        font-size: 24px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .block2 .dirch .article .main2{
+        margin: 0 auto;
     }
 }
