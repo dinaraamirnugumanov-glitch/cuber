@@ -1,5 +1,5 @@
 @media (max-Width: 600px){
-    .block3, .block4, .block5, .block6, .block7{
+    .block4{
         display: none;
     }
     .main_block .container{
@@ -99,5 +99,95 @@
     }
     .block2 .dirch .article .main2{
         margin: 0 auto;
+    }
+    .block3{
+        margin: 0% auto;
+        width: 95%;
+    }
+    .block3 article .logo_3{
+        width: 100%;
+        font-size: 16px;
+        font-weight: 400;
+    }
+    .block3 .cards{
+        flex-direction: column;
+    }
+    /* .block4{
+        width: 95%;
+        margin: 0% auto;
+        background-color: antiquewhite;
+    }
+    .block4 .container{
+        width: 100%;
+    }
+    .block4 .container article{
+        width: 100%;
+        background-color: black;
+    }
+    .block4 .container article h1{
+        font-size: 27px;
+        font-weight: 600;
+        text-align: center;
+        width: 100%;
+        background-color: blue;
+    }
+    .block4 .container article p{
+        font-size: 400;
+        font-size: 18px;
+        text-align: center;
+        width: 100%;
+        background-color: blueviolet;
+    }
+    .block4 .container article button{
+        margin: 0% auto;
+    } */
+
+    .block5{
+        background-color: blue;
+        width: 95%;
+    }
+    .block5 .block{
+        width: 95%;
+        margin: 0% auto;
+    }
+    .block5 .block h1{
+        font-size: 27px;
+    }
+    .block5 .block p{
+        font-size: 13px;
+        text-align: left;
+        margin-bottom: -10px;
+    }
+
+    .block6{
+        width: 95%;
+        margin: 0% auto;
+    }
+    .block6 .container{
+        width: 100%;
+    }
+    .block6 .container .first{
+        width: 100%;
+    }
+    .block6 .container .first  h1{
+        font-weight: 600;
+        font-size: 20px;
+    }
+    .block6 .container .first  p{
+        font-size: 15px;
+    }
+    .block6 .container .posts{
+        flex-direction: column;
+    }
+    .block6 .container .posts .post p{
+        margin-bottom: 10px;
+    }
+    .block6 .container .posts .post{
+        border-bottom: 1px solid rgba(62, 85, 104, 0.445);
+        margin-bottom: 20px;
+    }
+    .block7 .container{
+        width: 95%;
+        background-color: black;
     }
 }

@@ -241,7 +241,7 @@ color: #1e1e1e;
 .block4 .container{
     width: 1012px;
     margin: 0 auto;
-    display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: space-between;
 }
